@@ -1,0 +1,29 @@
+name: findvora
+description: FindVora — Universal Search, Smart Scanner, Colorful Writing, Q&A PDF Export, AI Chat & Mini Games.
+publish_to: 'none'
+version: 1.0.0+2
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+  shared_preferences: ^2.3.2
+  url_launcher: ^6.3.1
+  http: ^1.2.2
+  mobile_scanner: ^6.0.2
+  image_picker: ^1.1.2
+  google_mlkit_text_recognition: ^0.14.0
+  google_fonts: ^6.2.1
+  pdf: ^3.11.1
+  printing: ^5.13.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
